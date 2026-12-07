@@ -82,5 +82,7 @@
       ]
     ],
     "titulo_blog": "Blog"
-  }
+  },
+  "nombre_html": "<span style=\"color:#5A2E2E\">Bocasugart</span>",
+  "creditos_html": "Hecho con <span style=\"font-size:.8em\">🤎</span> en Santiago, Chile · Desarrollado por <a href=\"https://gestixpro.cl/\" target=\"_blank\" rel=\"noopener\" style=\"color:#050d1f;font-weight:inherit;text-decoration:none\">Gestix<span style=\"color:#00c2e0\">Pro</span></a>"
 }
